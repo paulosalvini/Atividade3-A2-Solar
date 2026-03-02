@@ -1,16 +1,5 @@
 # Laboratório de Qualidade de Código
 
-Este repositório foi desenvolvido para fins acadêmicos e contém exemplos práticos que demonstram a diferença entre códigos de má qualidade e códigos que seguem boas práticas de engenharia de software (**Clean Code**, **SOLID** e **Segurança**).
-
----
-
-## Identificação
-- **Nome:** [Seu Nome Completo]
-- **Curso:** Bacharelado em Sistemas de Informação
-- **Linguagem Escolhida:** TypeScript (Node.js)
-
----
-
 ## Sobre o Exercício
 A qualidade de código não é apenas sobre o software "funcionar", mas sobre sua capacidade de ser compreendido, mantido e evoluído por seres humanos. Um código de má qualidade gera dívida técnica, aumenta o custo de manutenção e facilita o surgimento de bugs e vulnerabilidades.
 
